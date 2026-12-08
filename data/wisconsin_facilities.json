@@ -4595,8 +4595,8 @@
     "name": "Innovative Tax Solutions",
     "category": "Tax preparation",
     "phone": "+1 920-445-4572",
-    "website": "http://www.innovativetaxforyou.com/",
-    "address": "2149 Velp Ave, Green Bay, WI 54303",
+    "website": "https://innovativetaxforyou.com/",
+    "address": "2170 Velp Ave, Ste 105, Green Bay, WI 54303",
     "city": "Green Bay",
     "state": "Wisconsin",
     "state_code": "WI",
@@ -4605,7 +4605,9 @@
     "longitude": -88.06866099999999,
     "rating": 5.0,
     "reviews": 48,
-    "place_id": "ChIJp_RYvTL7AogRyGHk-BBLxHc"
+    "place_id": "ChIJp_RYvTL7AogRyGHk-BBLxHc",
+    "claimed": true,
+    "recommended": true
   },
   {
     "name": "The Bookkeepers LLC",
